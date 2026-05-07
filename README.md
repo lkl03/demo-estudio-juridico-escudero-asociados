@@ -1,2 +1,7 @@
-# demo-estudio-juridico-escudero-asociados
-Demo web para Estudio jurídico Escudero &amp; Asociados — diseñada por eterlab.
+# Estudio jurídico Escudero & Asociados
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
